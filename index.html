@@ -1,0 +1,128 @@
+<!DOCTYPE html> <!--Doctype define el tipo del archivo-->
+<html lang="es"> <!--lang decalara el idioma-->
+
+<head> <!--parte no visible/config-->
+    <meta charset="UTF-8"> <!--permite acentos y ñ-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--vista de la pagina en celulares-->
+    <title>Nombre de la empresa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<!--contenido visible de la pagina-->
+<body>
+    <header>
+        <div class="logo">
+            <!--pequeño ajuste que permite al usuario volver 
+            al principio de la pagina al clickear en el logo-->
+            <a href= "index.html">Logo Empresa</a>
+        </div>
+        <h1>Nombre de la empresa</h1>
+    </header>
+
+    <!--barra de navegacion-->
+    <nav>
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Catálogo</a></li>
+            <li><a href="#">Ofertas</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Registrarse</a></li>
+        </ul>
+    </nav>
+
+    <!--todo lo que este dentro de "main container" tendra el mismo estilo-->
+    <div class="main-container">
+        
+        <aside class="sidebar"> <!--columna vertical-->
+            <ul>
+                <li><a href="#">Arma tu PC</a></li>
+                <li><a href="#">Componentes de PC</a></li>
+                <li><a href="#">Notebook</a></li>
+                <li><a href="#">Monitores</a></li>
+                <li><a href="#">Periféricos</a></li>
+                <li><a href="#">Cables y conectividad</a></li>
+                <li><a href="#">Telefonía</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <section class="products"> <!--expositor/catalogo general-->
+                <article class="product">  <!--"article" contenido independiente y reutilizable
+                                                tarjeta de producto para estante-->
+                    <img src="https://static.thenounproject.com/png/50320-200.png" alt="Producto">
+                    <h3>Nombre del producto</h3>
+                    <p class="price">Precio</p>
+                </article>
+                <article class="product">
+                    <img src="https://static.thenounproject.com/png/50320-200.png" alt="Producto">
+                    <h3>Nombre del producto</h3>
+                    <p class="price">Precio</p>
+                </article>
+                <article class="product">
+                    <img src="https://static.thenounproject.com/png/50320-200.png" alt="Producto">
+                    <h3>Nombre del producto</h3>
+                    <p class="price">Precio</p>
+                </article>
+                <article class="product">
+                    <img src="https://static.thenounproject.com/png/50320-200.png" alt="Producto">
+                    <h3>Nombre del producto</h3>
+                    <p class="price">Precio</p>
+                </article>
+                <article class="product">
+                    <img src="https://static.thenounproject.com/png/50320-200.png" alt="Producto">
+                    <h3>Nombre del producto</h3>
+                    <p class="price">Precio</p>
+                </article>
+                <article class="product">
+                    <img src="https://static.thenounproject.com/png/50320-200.png" alt="Producto">
+                    <h3>Nombre del producto</h3>
+                    <p class="price">Precio</p>
+                </article>
+                <article class="product">
+                    <img src="https://static.thenounproject.com/png/50320-200.png" alt="Producto">
+                    <h3>Nombre del producto</h3>
+                    <p class="price">Precio</p>
+                </article>
+                <article class="product">
+                    <img src="https://static.thenounproject.com/png/50320-200.png" alt="Producto">
+                    <h3>Nombre del producto</h3>
+                    <p class="price">Precio</p>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <footer> <!--pie de pagina-->
+        <section>
+            <h4>Información</h4>
+            <ul>                                     <!--"ul" lista no ordenada-->
+                <li><a href="#">Empresa</a></li>     <!--"li" item de la lista-->
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </section>
+        <section>
+            <h4>Enlaces útiles</h4>
+            <ul>
+                <li><a href="#">Garantías</a></li>
+                <li><a href="#">Formas de pago</a></li>
+            </ul>
+        </section>
+        <section>
+            <h4>Novedades</h4>
+            <ul>
+                <li><a href="#">Suscripción</a></li>
+                <li><a href="#">Blog</a></li>
+            </ul>
+        </section>
+        <section>
+            <h4>Atención</h4>
+            <p>Lun a Vie 08:30 a 12:30 y de 16:30 a 20:30 hs</p>
+            <p>Sab 08:30 a 13:00 hrs</p>
+        </section>
+        <section>
+            <h4>Desarrollado por</h4>
+            <p>Grupo 8</p>
+        </section>
+    </footer>
+</body>
+</html>
